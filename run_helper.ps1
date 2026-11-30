@@ -6,11 +6,11 @@ param (
 $ErrorActionPreference = "Stop"
 
 $ProjectRoot = $PSScriptRoot
-$ScratchFile = "C:\Users\SozeriEK\AppData\Roaming\Google\AndroidStudio2026.2.2\scratches\BtL2capBondHelper.java"
+$ScratchFile = "C:\Users\<Username>\AppData\Roaming\Google\AndroidStudio2026.2.2\scratches\BtL2capBondHelper.java"
 $BuildDir = Join-Path $ProjectRoot "build_helper"
 $DexFile = Join-Path $BuildDir "BtL2capBondHelper.dex"
 $Javac = "C:\Program Files\Android\Android Studio\jbr\bin\javac.exe"
-$AndroidJar = "C:\Users\SozeriEK\AppData\Local\Android\Sdk\platforms\android-37.0\android.jar"
+$AndroidJar = "C:\Users\<Username>\AppData\Local\Android\Sdk\platforms\android-37.0\android.jar"
 $D8 = "C:\Users\SozeriEK\AppData\Local\Android\Sdk\build-tools\36.0.0\d8.bat"
 
 # 1. Compile scratch file to DEX if needed
